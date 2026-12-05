@@ -1,43 +1,9 @@
 
 /*
- * Cross-Layer Simulation of ARQ over a Reservation-Based MAC
- *
+ * Cross Layer Network Protocol Design and Simulation 
+ * 
  * COE 4DK4 Lab 5
- *
- * Built on the Simlib simulation library,
- * Copyright (C) 2014 Terence D. Todd Hamilton, Ontario, CANADA
- * todd@mcmaster.ca
- *
- */
-
-/*******************************************************************************/
-
-/*
- * Reservation MAC, adapted from the S-ALOHA packet reservation of Lab 3
- * Part 6.
- *
- * MAC cycle. One cycle is one frame transmission time D. On the
- * separate reservation channel each cycle holds M minislots of length
- * D / M, numbered 0, 1, 2, ... from t = 0. On the forward data
- * channel a data slot lasts D and carries one frame.
- *
- * Requests. A sender that holds no reservation and has an eligible
- * frame (decided by ARQ) sends a request in the first minislot it may
- * use. In the SCHEDULED baseline link 0 uses only the even-numbered
- * minislots and link 1 only the odd-numbered minislots, so requests
- * never collide. In CONTENTION mode either link may use any minislot.
- * If both links send in the same minislot the requests collide, and
- * each sender waits a random number of minislots chosen uniformly from
- * [0, 2^Nc) before its next try (binary exponential backoff, Nc
- * capped at MAX_BACKOFF_EXPONENT). The result of a request is known at
- * the end of its minislot.
- *
- * Data slots. A successful request is assigned the earliest data slot
- * that starts at or after the end of its minislot and after every slot
- * already assigned (FCFS, as in Lab 3 Part 6). One reservation is valid
- * for that single data slot only. A sender holds at most one
- * reservation: it can request again only once its data slot is over.
- * Data slots always start on minislot boundaries.
+ * 
  */
 
 /*******************************************************************************/

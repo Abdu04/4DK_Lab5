@@ -1,5 +1,7 @@
 """
-Cross-Layer Simulation of ARQ over a Reservation-Based MAC -- COE 4DK4 Lab 5
+Cross Layer Network Protocol Design and Simulation 
+
+COE 4DK4 Lab 5
 
 Draws the plots for the adapted experiments from the CSV files that
 arq_mac_sim writes to the results directory, and writes one summary CSV
@@ -8,8 +10,8 @@ error bar is the 95% confidence interval of that mean (Student t, one
 value per seed). Only markers are drawn for simulation results (no
 interpolation). Dashed lines are analytical results.
 
-Usage: python3 plot_results.py
 """
+
 
 import csv
 import math

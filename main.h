@@ -1,13 +1,9 @@
 
 /*
- * Cross-Layer Simulation of ARQ over a Reservation-Based MAC
- *
+ * Cross Layer Network Protocol Design and Simulation 
+ * 
  * COE 4DK4 Lab 5
- *
- * Built on the Simlib simulation library,
- * Copyright (C) 2014 Terence D. Todd Hamilton, Ontario, CANADA
- * todd@mcmaster.ca
- *
+ * 
  */
 
 /**********************************************************************/
